@@ -17,7 +17,7 @@ jobs:
     with:
       pr-author: dependabot[bot]
       projects-json: '[{"name":"github-actions","ecosystem":"github-actions","path":".","timeout-minutes":5}]'
-      policy-ref: 2d13573e3ccf32c3fe25c3968a887a13bfb58cc4
+      policy-ref: 60dc7acaec56b4a3314f5303e5ec71aad81f8f63
 
   dependency-gate:
     name: dependency-gate
